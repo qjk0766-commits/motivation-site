@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-lang="aboutTitle">Теоретичні основи мотивації</title>
+  <link rel="stylesheet" href="css/theme-y2k.css">
+  <script defer src="js/lang.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/about.js"></script>
+</head>
+
+<body>
+  <div class="window">
+    <div class="title-bar">
+      <span data-lang="aboutApp">📘 Теоретичні основи мотивації</span>
+      <div class="controls">
+        <select id="lang-toggle">
+          <option value="ua" selected>UA</option>
+          <option value="en">EN</option>
+        </select>
+        <button id="theme-toggle">🌙</button>
+      </div>
+    </div>
+
+    <header class="hero">
+      <h1 data-lang="aboutHeader">Теоретичні основи мотивації в навчанні</h1>
+      <p data-lang="aboutSub">
+        Мотивація — рушійна сила, що визначає, наскільки глибоко та охоче учень засвоює знання.
+      </p>
+    </header>
+
+    <div id="nav-placeholder"></div>
+
+    <main class="content">
+      <section class="info-block">
+        <h2 data-lang="motivationDefTitle">Що таке мотивація?</h2>
+        <p data-lang="motivationDefText">
+          Мотивація — це внутрішній стан, який спонукає людину діяти, досягати цілей та розвиватися. 
+          У контексті освіти вона визначає інтерес, старанність і готовність учня навчатися. 
+          Саме мотивація перетворює “треба” на “хочу”.
+        </p>
+      </section>
+
+      <section class="info-block">
+        <h2 data-lang="motivationTypesTitle">Види мотивації</h2>
+        <ul>
+          <li data-lang="motivationType1"><b>Внутрішня мотивація</b> — бажання вчитися з інтересу та задоволення.</li>
+          <li data-lang="motivationType2"><b>Зовнішня мотивація</b> — прагнення досягти результату через винагороду, похвалу чи оцінку.</li>
+        </ul>
+      </section>
+
+      <section class="info-block">
+        <h2 data-lang="motivationFactorsTitle">Фактори, що впливають на мотивацію</h2>
+        <p data-lang="motivationFactorsText">
+          На формування мотивації впливають умови навчання, емоційний стан, підтримка вчителя та родини, 
+          відчуття успіху й самостійності. Найсильніше мотивацію підтримують позитивні емоції та атмосфера довіри.
+        </p>
+      </section>
+
+      <section class="info-block">
+        <h2 data-lang="motivationSupportTitle">Як підтримувати мотивацію?</h2>
+        <ul>
+          <li data-lang="motivationSupport1">Підкреслюйте успіхи, навіть невеликі.</li>
+          <li data-lang="motivationSupport2">Створюйте умови для самовираження.</li>
+          <li data-lang="motivationSupport3">Давайте дітям відчути власну значущість.</li>
+          <li data-lang="motivationSupport4">Підтримуйте щирий інтерес до теми.</li>
+        </ul>
+      </section>
+
+      <section class="info-block">
+        <h2 data-lang="motivationConclusionTitle">Висновок</h2>
+        <p data-lang="motivationConclusionText">
+          Мотивація — це серце навчального процесу. Коли учень відчуває підтримку, розуміння та бачить сенс у навчанні, 
+          він відкриває потенціал, розвиває самостійність і впевненість у власних силах.
+        </p>
+      </section>
+
+      <div class="motivation-check">
+        <button id="motivation-test" data-lang="motivationBtn">💬 Перевір свій рівень мотивації</button>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2025 <span data-lang="footerName">Мотивація учнів</span> | ВДПУ</p>
+      <p data-lang="footerAuthor">
+        Автор: Коновчук Владислава Ігорівна, група 3БПС
+      </p>
+    </footer>
+  </div>
+
+  <!-- Pop-up -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <span id="popup-close">✖</span>
+      <h3 data-lang="popupTitle">💡 Мотиваційне повідомлення</h3>
+      <p id="popup-text"></p>
+    </div>
+  </div>
+</body>
+</html>

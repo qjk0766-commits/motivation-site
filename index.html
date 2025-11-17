@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-lang="title">Мотивація учнів: Ключ до успішного навчання</title>
+  <link rel="stylesheet" href="css/theme-y2k.css" />
+  <script defer src="js/lang.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/script.js"></script>
+</head>
+
+<body>
+  <div class="window">
+    <div class="title-bar">
+      <span id="app-name" data-lang="appName">💗 Мотивація учнів</span>
+      <div class="controls">
+        <select id="lang-toggle">
+          <option value="ua" selected>UA</option>
+          <option value="en">EN</option>
+        </select>
+        <button id="theme-toggle">🌙</button>
+      </div>
+    </div>
+
+    <header class="hero">
+      <h1 id="hero-title" data-lang="heroTitle">
+        Мотивація учнів: Ключ до успішного навчання
+      </h1>
+      <p id="hero-sub" data-lang="heroSub">
+        Натхнення, підтримка, співпраця — три складові успішного навчання.
+        Обери свій розділ і отримай пораду, що зробить день яскравішим 🌸
+      </p>
+    </header>
+
+    <!-- Глобальна навігація -->
+    <div id="nav-placeholder"></div>
+
+    <!-- Три інтерактивні карти порад -->
+    <section class="tips-grid">
+      <div class="tip-card" data-type="students">
+        <h2 data-lang="studentsTitle">🧒 Поради для учнів</h2>
+        <p data-lang="studentsDesc">Натисни, щоб отримати натхнення для навчання!</p>
+      </div>
+
+      <div class="tip-card" data-type="parents">
+        <h2 data-lang="parentsTitle">👨‍👩‍👧 Поради для батьків</h2>
+        <p data-lang="parentsDesc">Турбота та розуміння — найкраща підтримка для дитини.</p>
+      </div>
+
+      <div class="tip-card" data-type="teachers">
+        <h2 data-lang="teachersTitle">👩‍🏫 Поради для вчителів</h2>
+        <p data-lang="teachersDesc">Станьте джерелом натхнення для своїх учнів.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 <span data-lang="footerName">Мотивація учнів</span> | ВДПУ</p>
+      <p data-lang="footerAuthor">
+        Автор: Коновчук Владислава Ігорівна, група 3БПС
+      </p>
+    </footer>
+  </div>
+
+  <!-- Pop-up поради -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <span id="popup-close">✖</span>
+      <h3 id="popup-title" data-lang="popupTitle">💡 Порада</h3>
+      <p id="popup-text"></p>
+      <button id="new-tip" data-lang="newTip">Отримати іншу пораду</button>
+    </div>
+  </div>
+</body>
+</html>
